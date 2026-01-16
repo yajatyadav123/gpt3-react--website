@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# gpt3-react--Js-website
+A modern, fully responsive React JS UI/UX landing page inspired by the GPT-3/OpenAI design. Built using reusable React components and modern CSS, this project focuses on clean layout, responsive design, and real-world front-end development best practices.
+>>>>>>> 4ff4bc938548620daeb7eb45225c53e4093df70d
